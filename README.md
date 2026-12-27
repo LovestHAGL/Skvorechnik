@@ -3,4 +3,4 @@
 Веб-страница для интерактивного просмотра трехмерной модели деревянного скворечника. Модель выполнена вручную в Blockbench и интегрирована на страницу с помощью библиотеки Model Viewer.
 
 **## Ссылка на опубликованный проект**
-https:[//github.io](https://github.com/LovestHAGL/Skvorechnik-)
+| https://lovesthagl.github.io/Skvorechnik-/ |
